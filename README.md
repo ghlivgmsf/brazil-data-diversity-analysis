@@ -28,8 +28,11 @@ The objective was to explore real-world data and identify patterns related to di
 ## Project Structure
 
 📂 notebooks → Python notebooks and analyses
+
 📂 dashboard → dashboard screenshots and links
+
 📂 data → processed datasets
+
 📂 images → charts and visualizations
 
 ## Key Insights
